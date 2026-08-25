@@ -1,0 +1,363 @@
+export interface Project {
+  title: string;
+  description: string;
+  image: string;
+  location: string;
+  year: string;
+  scale: string;
+  tags: string[];
+  services: string[];
+  obraInfo: {
+    tipoEmpreendimento: string;
+    escopo: string;
+    areaConstruida: string;
+    prazoEntrega: string;
+    diferenciais: string[];
+  };
+  galleryImages: string[];
+  execucaoImages?: string[];
+  videoUrl?: string;
+  credit?: string;
+}
+
+export const projects: Project[] = [
+  {
+    title: "HPlástica Hospital",
+    description: "Desenvolvimento de projetos complexos de engenharia e modelagem paramétrica para clínicas médicas de alto padrão.",
+    image: "https://i.ibb.co/zVfD3bqh/resultado-5.webp",
+    location: "Serra - ES",
+    year: "2021",
+    scale: "2663,84 m²",
+    tags: ["Projetos", "Monitoramento BIM", "Execução"],
+    services: ["Projetos", "Monitoramento BIM", "Execução"],
+    obraInfo: {
+      tipoEmpreendimento: "Edificação Institucional",
+      escopo: "Planejamento, Gerenciamento e Execução da Obra",
+      areaConstruida: "2663,84 m²",
+      prazoEntrega: "Concluído",
+      diferenciais: ["Planejamento Estratégico", "Fiscalização Técnica", "Gestão Integrada", "Tecnologia BIM Aplicada", "Controle de Qualidade"]
+    },
+    galleryImages: [
+      "https://i.ibb.co/wZ54V4G2/resultado-1.webp",
+      "https://i.ibb.co/4ZLY1pdm/resultado-2.webp",
+      "https://i.ibb.co/Zz5G8fgc/resultado-3.webp",
+      "https://i.ibb.co/23S3QRS6/resultado-4.webp",
+      "https://i.ibb.co/zVfD3bqh/resultado-5.webp",
+      "https://i.ibb.co/YTcJ9Gkt/resultado-6.webp",
+      "https://i.ibb.co/Kj009X9R/resultado-7.webp"
+    ],
+    execucaoImages: [
+      "https://i.ibb.co/r973hnp/IMG-0198.webp",
+      "https://i.ibb.co/2Y0p8x29/IMG-0196.webp",
+      "https://i.ibb.co/mCZCYfZP/IMG-0081.webp",
+      "https://i.ibb.co/008Tsrg/20200910-100027.webp",
+      "https://i.ibb.co/HLHtBT1f/20200910-100026.webp",
+      "https://i.ibb.co/39dFm12n/20200908-083855.webp",
+      "https://i.ibb.co/N5XfdYP/20191105-152028.webp",
+      "https://i.ibb.co/FbKFfWNj/20191014-104104.webp",
+      "https://i.ibb.co/nNHZf5NN/1.webp",
+      "https://i.ibb.co/hRzyvbP6/IMG-3216.webp",
+      "https://i.ibb.co/Xxjqz9CR/IMG-3212.webp",
+      "https://i.ibb.co/zhWTfWWY/IMG-2391.webp",
+      "https://i.ibb.co/VySSTXh/IMG-2234.webp",
+      "https://i.ibb.co/M5GRTPFC/IMG-1966.webp",
+      "https://i.ibb.co/wZfDVPRG/IMG-1965.webp",
+      "https://i.ibb.co/tMGCq7vB/IMG-1963.webp",
+      "https://i.ibb.co/Kx2p5Q71/IMG-1953.webp",
+      "https://i.ibb.co/PvqrZ6ss/IMG-1895.webp",
+      "https://i.ibb.co/d499X36X/IMG-1673.webp",
+      "https://i.ibb.co/hRX7t1CL/IMG-1657.webp",
+      "https://i.ibb.co/MDYvdxN7/IMG-1318.webp",
+      "https://i.ibb.co/PsMFpx55/IMG-1043.webp",
+      "https://i.ibb.co/YFG0VSvc/IMG-0860.webp",
+      "https://i.ibb.co/ns76s8nQ/IMG-0859.webp",
+      "https://i.ibb.co/9kT8wFhJ/IMG-0199.webp",
+      "https://i.ibb.co/TxGg2f37/IMG-0624.webp"
+    ],
+    credit: "Imagens cedidas por @hplasticahospital. Todos os direitos reservados."
+  },
+  {
+    title: "ICM Praia do Canto",
+    description: "Planejamento executivo, desenvolvimento de projetos e monitoramento sistemático em ambiente BIM para edificação institucional na Praia do Canto.",
+    image: "https://i.ibb.co/kgDNxvFB/IMG-1853.webp",
+    location: "Vitória - ES",
+    year: "2024",
+    scale: "1.500 m²",
+    tags: ["Execução", "Projetos", "Monitoramento BIM"],
+    services: ["Execução", "Projetos", "Monitoramento BIM"],
+    obraInfo: {
+      tipoEmpreendimento: "Edificação Institucional",
+      escopo: "Planejamento, Gerenciamento e Execução da Obra",
+      areaConstruida: "1.500 m²",
+      prazoEntrega: "Concluído",
+      diferenciais: ["Controle de Custos e Prazos", "Execução de Alto Padrão", "Tecnologia BIM Aplicada", "Comunicação Transparente", "Acompanhamento Técnico"]
+    },
+    galleryImages: [
+      "https://i.ibb.co/tPBRchsp/IMG-1852.webp",
+      "https://i.ibb.co/kgDNxvFB/IMG-1853.webp",
+      "https://i.ibb.co/4Zn6fkdX/IMG-1854.webp",
+      "https://i.ibb.co/svkD1qvR/IMG-1855.webp",
+      "https://i.ibb.co/vxYcGGbV/IMG-1857.webp",
+      "https://i.ibb.co/22Rb2D6/IMG-1858.webp",
+      "https://i.ibb.co/GvZ2WQJp/IMG-1859.webp",
+      "https://i.ibb.co/Rp1nPjVB/IMG-1860.webp",
+      "https://i.ibb.co/zHVjmx5D/IMG-1862.webp",
+      "https://i.ibb.co/kLDvKjf/IMG-1863.webp",
+      "https://i.ibb.co/yc7fsXkR/IMG-1864.webp",
+      "https://i.ibb.co/0ySzdLH8/IMG-1865.webp",
+      "https://i.ibb.co/svFsNgh3/IMG-1866.webp",
+      "https://i.ibb.co/whk5cQrr/IMG-1867.webp",
+      "https://i.ibb.co/DDCTGxYC/IMG-1868.webp",
+      "https://i.ibb.co/wNNphrkm/IMG-1869.webp",
+      "https://i.ibb.co/R83Kr85/IMG-1870.webp",
+      "https://i.ibb.co/KpZdCs8p/IMG-1871.webp",
+      "https://i.ibb.co/bM5XfR2c/IMG-1872.webp"
+    ],
+    execucaoImages: [
+      "https://i.ibb.co/c591TM5/IMG-7062.webp",
+      "https://i.ibb.co/prBz9g1R/IMG-6919.webp",
+      "https://i.ibb.co/QFzs3wT9/IMG-6825.webp",
+      "https://i.ibb.co/rR2DVksw/IMG-6693.webp",
+      "https://i.ibb.co/KpYQSjSn/IMG-6662.webp",
+      "https://i.ibb.co/DD42Mg4B/IMG-6552.webp",
+      "https://i.ibb.co/Xfb1vgTX/IMG-6347.webp",
+      "https://i.ibb.co/FLLkgCvP/IMG-8746.webp",
+      "https://i.ibb.co/bjbyN9C3/IMG-8733.webp",
+      "https://i.ibb.co/zV6hTs38/IMG-8732.webp",
+      "https://i.ibb.co/1GVThnXk/IMG-7617.webp",
+      "https://i.ibb.co/h1mP8pfn/IMG-7348.webp",
+      "https://i.ibb.co/60TmHjgj/IMG-7083.webp",
+      "https://i.ibb.co/ZP0wW29/IMG-7067.webp",
+      "https://i.ibb.co/r27DjvJ1/IMG-7356.webp",
+      "https://i.ibb.co/zVPGRtWq/IMG-6967.webp",
+      "https://i.ibb.co/tpH3ZTSP/IMG-6962.webp",
+      "https://i.ibb.co/ZpGSHVyX/IMG-6669.webp",
+      "https://i.ibb.co/4ZdTJ7V6/IMG-7358.webp",
+      "https://i.ibb.co/gLJ7Qcrd/IMG-6600.webp",
+      "https://i.ibb.co/4g9SBx7f/IMG-5348.webp",
+      "https://i.ibb.co/5xndfFFb/IMG-4254.webp",
+      "https://i.ibb.co/pj51Kppg/IMG-3498.webp",
+      "https://i.ibb.co/4wWRxJ8m/IMG-2781.webp",
+      "https://i.ibb.co/F4VdwL8J/IMG-2600.webp",
+      "https://i.ibb.co/fVVW4f3s/IMG-2540.webp",
+      "https://i.ibb.co/Jw4T1n8R/IMG-1637.webp",
+      "https://i.ibb.co/Nb78Qwk/IMG-2386.webp",
+      "https://i.ibb.co/YF9NvsRN/IMG-0949.webp",
+      "https://i.ibb.co/nHBzwPp/IMG-0335.webp",
+      "https://i.ibb.co/zTRwG5Lm/IMG-0956.webp",
+      "https://i.ibb.co/S4NmHfm8/5.webp",
+      "https://i.ibb.co/YF9NvsRN/IMG-0949.webp"
+    ]
+  },
+  {
+    title: "Comercial Atelier Locações",
+    description: "Planejamento e coordenação de projeto residencial e comercial de alto padrão, combinando soluções estéticas contemporâneas com máxima fidelidade executiva.",
+    image: "https://i.ibb.co/wNq5Mszm/IMG-0691.webp",
+    location: "Vitória - ES",
+    year: "2024",
+    scale: "Sob Consulta",
+    tags: ["Projetos", "Modelagem BIM", "Execução"],
+    services: ["Execução", "Projetos", "Planejamento"],
+    obraInfo: {
+      tipoEmpreendimento: "Edificação Comercial e Residencial",
+      escopo: "Planejamento, Gerenciamento e Execução da Obra",
+      areaConstruida: "Sob Consulta",
+      prazoEntrega: "Concluído",
+      diferenciais: ["Planejamento Estratégico", "Fiscalização Técnica", "Gestão Integrada", "Controle de Custos e Prazos", "Controle de Qualidade"]
+    },
+    galleryImages: [
+      "https://i.ibb.co/7NNMQ6tH/IMG-0687.webp",
+      "https://i.ibb.co/wNq5Mszm/IMG-0691.webp",
+      "https://i.ibb.co/s98RHfT8/IMG-0696.webp",
+      "https://i.ibb.co/W4V2N1Xz/IMG-0682.webp"
+    ],
+    execucaoImages: [
+      "https://i.ibb.co/BHMF5x2L/IMG-3668.webp",
+      "https://i.ibb.co/hJKqj89M/IMG-3635.webp",
+      "https://i.ibb.co/Mkg6qjhv/IMG-3407.webp",
+      "https://i.ibb.co/JWL9FcMN/IMG-2633.webp",
+      "https://i.ibb.co/pvSvtZBP/IMG-1978.webp",
+      "https://i.ibb.co/dS7ywJR/IMG-1976.webp",
+      "https://i.ibb.co/20QtrN7Q/IMG-1715.webp",
+      "https://i.ibb.co/cKyJqjYb/IMG-0832.webp",
+      "https://i.ibb.co/BV6Jvp4T/IMG-1624.webp",
+      "https://i.ibb.co/7tDKR16f/IMG-5522.webp",
+      "https://i.ibb.co/p6fYLQgn/IMG-0380.webp",
+      "https://i.ibb.co/PzVwJFPR/IMG-0263.webp",
+      "https://i.ibb.co/8n2QTL9x/IMG-9724.webp",
+      "https://i.ibb.co/Mq1vGNs/C4-A2-E7-D5-70-C0-43-D8-B3-B1-6-E4201-AD74-B0.webp",
+      "https://i.ibb.co/ccF147z8/IMG-9372.webp",
+      "https://i.ibb.co/G4VGRvGJ/IMG-7867.webp",
+      "https://i.ibb.co/39cq6bGY/IMG-7643.webp",
+      "https://i.ibb.co/DDxRLM8k/IMG-7511.webp",
+      "https://i.ibb.co/R4z1HR3n/IMG-6472.webp",
+      "https://i.ibb.co/chcCwqdc/IMG-6328.webp",
+      "https://i.ibb.co/LdCSJ0Vt/IMG-6300.webp",
+      "https://i.ibb.co/0pzXGxt6/IMG-6118.webp",
+      "https://i.ibb.co/d066350g/IMG-5802.webp",
+      "https://i.ibb.co/1Gqxf8Ps/IMG-5553.webp",
+      "https://i.ibb.co/DfpNK5Yb/IMG-5039.webp",
+      "https://i.ibb.co/qYr6QGyF/IMG-4869.webp",
+      "https://i.ibb.co/zHZnwJf6/IMG-4730.webp",
+      "https://i.ibb.co/C3SvLLnL/IMG-4757.webp",
+      "https://i.ibb.co/gMSzjDRv/IMG-4510.webp",
+      "https://i.ibb.co/Cp3mBwvw/IMG-4660.webp"
+    ]
+  },
+  {
+    title: "Clínica Unimed Vitória",
+    description: "Coordenação de projetos multidisciplinares e gerenciamento de modelos BIM integrados de alto detalhamento para o setor de saúde.",
+    image: "https://i.ibb.co/kscsZRV5/1.webp",
+    location: "Vitória - ES",
+    year: "2024",
+    scale: "Sob Consulta",
+    tags: ["Gerenciamento BIM", "Compatibilização", "Projetos"],
+    services: ["Gerenciamento BIM", "Compatibilização", "Projetos"],
+    obraInfo: {
+      tipoEmpreendimento: "Edificação Comercial / Clínica de Saúde",
+      escopo: "Gerenciamento e Compatibilização de Projetos",
+      areaConstruida: "Sob Consulta",
+      prazoEntrega: "Concluído",
+      diferenciais: ["Tecnologia BIM Aplicada", "Gestão Integrada", "Acompanhamento Técnico", "Fiscalização Técnica", "Comunicação Transparente"]
+    },
+    galleryImages: [
+      "https://i.ibb.co/v4R9Yh3x/5.webp",
+      "https://i.ibb.co/B5QPV9pr/4.webp",
+      "https://i.ibb.co/d4fSGP2C/3.webp",
+      "https://i.ibb.co/KcYh637Z/2.webp",
+      "https://i.ibb.co/kscsZRV5/1.webp"
+    ],
+    execucaoImages: [
+      "https://i.ibb.co/VYtXBMTK/20240816-140219.webp",
+      "https://i.ibb.co/BHYnYPNc/20240816-091454.webp",
+      "https://i.ibb.co/0pgTY1TD/20240807-170237.webp",
+      "https://i.ibb.co/SwzDFyJQ/20240807-170229.webp",
+      "https://i.ibb.co/DfhyVD2x/20240731-153319.webp",
+      "https://i.ibb.co/pj6j32pj/20240731-153235.webp",
+      "https://i.ibb.co/nqfchwmG/20240909-133046.webp",
+      "https://i.ibb.co/ZzttF5VF/20240828-094659.webp",
+      "https://i.ibb.co/MD3njyQ3/20240416-171039.webp",
+      "https://i.ibb.co/0VzBBRmC/20240407-084922.webp",
+      "https://i.ibb.co/Y792jRyR/20240320-113812.webp",
+      "https://i.ibb.co/rKBX1NgR/20240320-113752.webp",
+      "https://i.ibb.co/JwncYH4G/20240320-113743.webp",
+      "https://i.ibb.co/VWp8MPsK/20240629-140837.webp",
+      "https://i.ibb.co/dsw2myfY/20240608-113245.webp",
+      "https://i.ibb.co/s839MQN/20240611-115909.webp",
+      "https://i.ibb.co/Kz7SvN7M/20240731-150642.webp",
+      "https://i.ibb.co/V7gPzzW/20240731-150608.webp",
+      "https://i.ibb.co/Xxvr2bkx/20240731-150528.webp",
+      "https://i.ibb.co/spdghMbM/20240731-151507.webp",
+      "https://i.ibb.co/XxPcM26j/20240731-151447.webp",
+      "https://i.ibb.co/whvFnh3P/20240731-151410.webp",
+      "https://i.ibb.co/DDRbdGT4/20240731-150740.webp",
+      "https://i.ibb.co/3ygSTNfF/20240731-151115.webp",
+      "https://i.ibb.co/Dfkr4GkF/20240705-095636.webp",
+      "https://i.ibb.co/Kj4wzR6y/20240705-091022.webp",
+      "https://i.ibb.co/qFFVNfjN/20240703-100923.webp",
+      "https://i.ibb.co/C3wtXsJ3/20240703-095507.webp",
+      "https://i.ibb.co/rR6rZ6sP/20240701-140849.webp",
+      "https://i.ibb.co/RT6DpJc5/20240701-125033.webp",
+      "https://i.ibb.co/F4sffTPw/20240705-095650.webp",
+      "https://i.ibb.co/RGkhmGdm/20240701-094134.webp",
+      "https://i.ibb.co/JFd7Cpj5/20240306-111531.webp",
+      "https://i.ibb.co/tT6HkLMb/20240305-174734.webp",
+      "https://i.ibb.co/C3p0SNSK/20240305-173352.webp",
+      "https://i.ibb.co/yFZpcJd6/20240305-163521.webp",
+      "https://i.ibb.co/4ws8JfWt/20240308-141358.webp",
+      "https://i.ibb.co/xtfdNhmD/20240731-102813.webp",
+      "https://i.ibb.co/ccqFLccp/20240731-102156.webp",
+      "https://i.ibb.co/d4WYrNHf/20240731-091548-1.webp",
+      "https://i.ibb.co/C5mHZ6WN/20240801-090105.webp",
+      "https://i.ibb.co/XfxzTks9/20240801-090124.webp"
+    ],
+    credit: "Imagens: @unimed.vitoria • Todos os direitos reservados"
+  },
+  {
+    title: "Restaurante Figata",
+    description: "Compatibilização técnica rigorosa e detalhamento executivo para empreendimento gastronômico de alta sofisticação.",
+    image: "https://i.ibb.co/C34Z11Cx/6.webp",
+    location: "Vitória - ES",
+    year: "2026",
+    scale: "Sob Consulta",
+    tags: ["Projetos", "Compatibilização", "Gerenciamento"],
+    services: ["Projetos", "Compatibilização", "Gerenciamento"],
+    obraInfo: {
+      tipoEmpreendimento: "Empreendimento Gastronômico / Comercial",
+      escopo: "Planejamento, Gerenciamento e Execução da Obra",
+      areaConstruida: "Sob Consulta",
+      prazoEntrega: "Concluído",
+      diferenciais: ["Execução de Alto Padrão", "Controle de Custos e Prazos", "Controle de Qualidade", "Acompanhamento Técnico", "Gestão Integrada"]
+    },
+    galleryImages: [
+      "https://i.ibb.co/4Z7VNLpq/7.webp",
+      "https://i.ibb.co/HLKrxQkL/1.webp",
+      "https://i.ibb.co/spxrjB5N/2.webp",
+      "https://i.ibb.co/5gXp6gRg/3.webp",
+      "https://i.ibb.co/Psn7Wh57/4.webp",
+      "https://i.ibb.co/gF7dSpfG/5.webp",
+      "https://i.ibb.co/C34Z11Cx/6.webp"
+    ],
+    execucaoImages: [
+      "https://i.ibb.co/q3bQ6GS8/pfa-5.webp",
+      "https://i.ibb.co/Z1kwBcSx/pfa-4.webp",
+      "https://i.ibb.co/NhrkBVH/pfa-3.webp",
+      "https://i.ibb.co/ZR7dvByd/pfa-2.webp",
+      "https://i.ibb.co/0Vjj55bJ/pfa-1.webp",
+      "https://i.ibb.co/JWJbffLg/pfa-7.webp",
+      "https://i.ibb.co/7tfBSPMk/pfa-6.webp",
+      "https://i.ibb.co/qYFr5cs7/pf9.webp",
+      "https://i.ibb.co/8nRGj475/pf8.webp",
+      "https://i.ibb.co/JRLBGLb6/pf7.webp",
+      "https://i.ibb.co/k2DTzLsW/pf6.webp",
+      "https://i.ibb.co/BV3qvZSy/pf5.webp",
+      "https://i.ibb.co/xqhpVbzf/pf4.webp",
+      "https://i.ibb.co/XfrYPG9r/pf3.webp",
+      "https://i.ibb.co/zWs7cVQC/pf1.webp",
+      "https://i.ibb.co/GQnkmvjS/pf2.webp"
+    ],
+    credit: "Imagens: @figata.br • Todos os direitos reservados"
+  },
+  {
+    title: "Ótica Vizzi",
+    description: "Desenvolvimento de projetos executivos de alta precisão e compatibilização estrutural completa em BIM para empreendimento corporativo.",
+    image: "https://i.ibb.co/Df9d31TS/Capa.jpg",
+    location: "Vitória - ES",
+    year: "2026",
+    scale: "Sob Consulta",
+    tags: ["Projetos", "Compatibilização", "Modelagem BIM"],
+    services: ["Projetos", "Compatibilização", "Modelagem BIM"],
+    obraInfo: {
+      tipoEmpreendimento: "Empreendimento Comercial",
+      escopo: "Planejamento, Gerenciamento e Execução da Obra",
+      areaConstruida: "Sob Consulta",
+      prazoEntrega: "Concluído",
+      diferenciais: ["Planejamento Estratégico", "Tecnologia BIM Aplicada", "Fiscalização Técnica", "Gestão Integrada", "Comunicação Transparente"]
+    },
+    galleryImages: ["https://res.cloudinary.com/eqfbxuf9/video/upload/V%C3%ADdeo-Resultado_rl0hwy.jpg"],
+    execucaoImages: [
+      "https://i.ibb.co/N6kVmGQR/IMG-2190.webp",
+      "https://i.ibb.co/Vcg9HT2w/IMG-2189.webp",
+      "https://i.ibb.co/5X4HBPYX/IMG-1329.webp",
+      "https://i.ibb.co/49mmv2t/IMG-1306.webp",
+      "https://i.ibb.co/twRSrcKV/IMG-1305.webp",
+      "https://i.ibb.co/Qv7scnkd/IMG-1292.webp",
+      "https://i.ibb.co/vx4V72SS/IMG-1290.webp",
+      "https://i.ibb.co/ns50MsnN/IMG-1121.webp",
+      "https://i.ibb.co/6c69Ds5n/IMG-1120.webp",
+      "https://i.ibb.co/bRBc3SgR/IMG-1118.webp",
+      "https://i.ibb.co/6c4JhqPQ/IMG-1077.webp",
+      "https://i.ibb.co/6cFWtDZ9/IMG-1076.webp",
+      "https://i.ibb.co/qMwm6Y5Z/IMG-1075.webp",
+      "https://i.ibb.co/Qv3B3BTf/IMG-1069.webp",
+      "https://i.ibb.co/4n4mRvt3/IMG-2196.webp",
+      "https://i.ibb.co/mCgh0Fh1/IMG-2195.webp",
+      "https://i.ibb.co/Ngy5y3TG/IMG-2194.webp",
+      "https://i.ibb.co/Csp04wpy/IMG-2193.webp",
+      "https://i.ibb.co/DDmXgCn6/IMG-2192.webp",
+      "https://i.ibb.co/bgCbKr8t/IMG-2191.webp"
+    ],
+    videoUrl: "https://player.cloudinary.com/embed/?cloud_name=eqfbxuf9&public_id=V%C3%ADdeo-Resultado_rl0hwy",
+    credit: "Imagens por @oticasvizzi. Todos os direitos reservados."
+  }
+];

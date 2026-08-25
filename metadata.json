@@ -1,0 +1,6 @@
+{
+  "name": "Texmar Engenharia",
+  "description": "Site institucional da Texmar Engenharia, especializada em engenharia BIM, automação de projetos e gerenciamento de obras de alto padrão.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
